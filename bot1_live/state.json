@@ -1,6 +1,6 @@
 {
   "_trade_counter": 4932,
-  "_paper_balance_irt": 3244807.2787276735,
+  "_paper_balance_irt": 3248831.735358446,
   "ADAIRT__smc__last_candle": "2026-11-29 07:00:00",
   "SEIIRT__smc__last_candle": "2026-11-29 08:45:00",
   "SHIBIRT__smc__last_candle": "2026-11-29 04:45:00",
@@ -58,7 +58,7 @@
     "trade_id": 4813,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1795957266561,
+    "last_checked_ms": 1795958142762,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -98,7 +98,7 @@
     "trade_id": 4825,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1795957273678,
+    "last_checked_ms": 1795958150908,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -135,56 +135,6 @@
     },
     "realized_pnl": 1823.2284151283193
   },
-  "SOLIRT__smc": {
-    "direction": "long",
-    "entry": 20882466.0,
-    "sl": 20882466.0,
-    "sl_initial": 20640759.954115767,
-    "tp1": 21245025.06882635,
-    "tp2": 21607584.137652703,
-    "source_label": "ICT/SMC Scalp Pro",
-    "opened_at": "2026-11-27 14:45:00",
-    "margin_symbol": "SOL_IRT",
-    "trade_id": 4827,
-    "margin_irt": 200000.0,
-    "notional_irt": 200000.0,
-    "last_checked_ms": 1795957295037,
-    "raw_direction": "short",
-    "leverage": 1.0,
-    "timeframe": "15m",
-    "candle_time": "2026-11-27 14:45:00",
-    "session": "لندن",
-    "adx_value": null,
-    "signal_score": 5,
-    "market_snapshot": {
-      "recent_bull_sweep": true,
-      "recent_bear_sweep": false,
-      "vol_spike": true,
-      "strong_bull_rej": false,
-      "strong_bear_rej": true,
-      "htf_bullish": false,
-      "htf_bearish": true,
-      "discount_zone": true,
-      "premium_zone": false,
-      "rsi_value": 15.93,
-      "rsi_bull_ok": false,
-      "rsi_bear_ok": true,
-      "bull_fvg_count": 3,
-      "bear_fvg_count": 3,
-      "bull_ob_count": 2,
-      "bear_ob_count": 1,
-      "trend": -1
-    },
-    "lot_a": {
-      "qty": 0.004,
-      "status": "closed"
-    },
-    "lot_b": {
-      "qty": 0.004,
-      "status": "open"
-    },
-    "realized_pnl": 1450.2362753054053
-  },
   "ETHIRT__st": {
     "direction": "long",
     "entry": 491950000.5,
@@ -198,7 +148,7 @@
     "trade_id": 4915,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1795957272564,
+    "last_checked_ms": 1795958149831,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -238,7 +188,7 @@
     "trade_id": 4916,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1795957293839,
+    "last_checked_ms": 1795958173621,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -278,7 +228,7 @@
     "trade_id": 4930,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1795957288072,
+    "last_checked_ms": 1795958167570,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -317,7 +267,7 @@
   "HBARIRT__smc": {
     "direction": "long",
     "entry": 15523.0,
-    "sl": 15406.681664062793,
+    "sl": 15523.0,
     "sl_initial": 15406.681664062793,
     "tp1": 15697.47750390581,
     "tp2": 15871.955007811623,
@@ -327,7 +277,7 @@
     "trade_id": 4931,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1795957280697,
+    "last_checked_ms": 1795958159424,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -356,12 +306,13 @@
     },
     "lot_a": {
       "qty": 6.442,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 6.4421,
       "status": "open"
-    }
+    },
+    "realized_pnl": 1123.9840801612247
   },
   "NOTIRT__smc": {
     "direction": "long",
@@ -376,7 +327,7 @@
     "trade_id": 4932,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1795957285145,
+    "last_checked_ms": 1795958165393,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
