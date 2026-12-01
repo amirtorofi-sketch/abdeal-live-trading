@@ -1,6 +1,6 @@
 {
   "_trade_counter": 5049,
-  "_paper_balance_irt": 3232085.770068385,
+  "_paper_balance_irt": 3242412.810029578,
   "ADAIRT__smc__last_candle": "2026-12-01 02:15:00",
   "SEIIRT__smc__last_candle": "2026-12-01 03:30:00",
   "SHIBIRT__smc__last_candle": "2026-12-01 02:15:00",
@@ -58,7 +58,7 @@
     "trade_id": 4813,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796130946198,
+    "last_checked_ms": 1796131856287,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -98,7 +98,7 @@
     "trade_id": 4934,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796130965304,
+    "last_checked_ms": 1796131876138,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -138,7 +138,7 @@
     "trade_id": 4935,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796130995282,
+    "last_checked_ms": 1796131913295,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -165,47 +165,6 @@
       "status": "open"
     }
   },
-  "WIFIRT__st": {
-    "direction": "long",
-    "entry": 41045.5,
-    "sl": 41045.5,
-    "sl_initial": 40326.48439552294,
-    "tp1": 42124.0234067156,
-    "tp2": 43202.54681343118,
-    "source_label": "Supertrend+ADX",
-    "opened_at": "2026-11-30 09:30:00",
-    "margin_symbol": "WIF_IRT",
-    "trade_id": 4988,
-    "margin_irt": 200000.0,
-    "notional_irt": 600000.0,
-    "last_checked_ms": 1796130990171,
-    "raw_direction": "short",
-    "leverage": 3.0,
-    "timeframe": "15m",
-    "candle_time": "2026-11-30 09:30:00",
-    "session": "لندن",
-    "adx_value": 16.37851840277068,
-    "signal_score": null,
-    "market_snapshot": {
-      "adx": 16.379,
-      "di_plus": 22.394,
-      "di_minus": 28.443,
-      "ema_trend": 0.136855,
-      "close_vs_ema": "below",
-      "volume": 128440.09,
-      "vol_ma": 67761.5645,
-      "vol_above_ma": true
-    },
-    "lot_a": {
-      "qty": 7.3,
-      "status": "closed"
-    },
-    "lot_b": {
-      "qty": 7.31,
-      "status": "open"
-    },
-    "realized_pnl": 7873.220869023865
-  },
   "DOGEIRT__smc": {
     "direction": "short",
     "entry": 18054.5,
@@ -219,7 +178,7 @@
     "trade_id": 5031,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796130949623,
+    "last_checked_ms": 1796131859476,
     "raw_direction": "long",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -269,7 +228,7 @@
     "trade_id": 5032,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796130976139,
+    "last_checked_ms": 1796131890420,
     "raw_direction": "long",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -305,56 +264,6 @@
       "status": "open"
     }
   },
-  "WIFIRT__smc": {
-    "direction": "short",
-    "entry": 42464.0,
-    "sl": 42464.0,
-    "sl_initial": 43018.2834540889,
-    "tp1": 41632.57481886665,
-    "tp2": 40801.14963773329,
-    "source_label": "ICT/SMC Scalp Pro",
-    "opened_at": "2026-12-01 02:15:00",
-    "margin_symbol": "WIF_IRT",
-    "trade_id": 5035,
-    "margin_irt": 200000.0,
-    "notional_irt": 200000.0,
-    "last_checked_ms": 1796130990824,
-    "raw_direction": "long",
-    "leverage": 1.0,
-    "timeframe": "15m",
-    "candle_time": "2026-12-01 02:15:00",
-    "session": "آسیا",
-    "adx_value": null,
-    "signal_score": 5,
-    "market_snapshot": {
-      "recent_bull_sweep": false,
-      "recent_bear_sweep": true,
-      "vol_spike": true,
-      "strong_bull_rej": true,
-      "strong_bear_rej": false,
-      "htf_bullish": true,
-      "htf_bearish": false,
-      "discount_zone": false,
-      "premium_zone": true,
-      "rsi_value": 72.93,
-      "rsi_bull_ok": true,
-      "rsi_bear_ok": false,
-      "bull_fvg_count": 6,
-      "bear_fvg_count": 0,
-      "bull_ob_count": 3,
-      "bear_ob_count": 1,
-      "trend": 1
-    },
-    "lot_a": {
-      "qty": 2.35,
-      "status": "closed"
-    },
-    "lot_b": {
-      "qty": 2.35,
-      "status": "open"
-    },
-    "realized_pnl": 1953.8491756633784
-  },
   "DOGSIRT__smc": {
     "direction": "short",
     "entry": 7.365,
@@ -368,7 +277,7 @@
     "trade_id": 5036,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796130952099,
+    "last_checked_ms": 1796131861958,
     "raw_direction": "long",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -405,56 +314,6 @@
     },
     "realized_pnl": 1804.979462303363
   },
-  "PEPEIRT__smc": {
-    "direction": "short",
-    "entry": 1.15059,
-    "sl": 1.15059,
-    "sl_initial": 1.1764464792633567,
-    "tp1": 1.1118052811049652,
-    "tp2": 1.0730205622099303,
-    "source_label": "ICT/SMC Scalp Pro",
-    "opened_at": "2026-12-01 03:30:00",
-    "margin_symbol": "PEPE_IRT",
-    "trade_id": 5037,
-    "margin_irt": 200000.0,
-    "notional_irt": 200000.0,
-    "last_checked_ms": 1796130971461,
-    "raw_direction": "long",
-    "leverage": 1.0,
-    "timeframe": "15m",
-    "candle_time": "2026-12-01 03:30:00",
-    "session": "آسیا",
-    "adx_value": null,
-    "signal_score": 5,
-    "market_snapshot": {
-      "recent_bull_sweep": false,
-      "recent_bear_sweep": false,
-      "vol_spike": true,
-      "strong_bull_rej": true,
-      "strong_bear_rej": false,
-      "htf_bullish": true,
-      "htf_bearish": false,
-      "discount_zone": false,
-      "premium_zone": true,
-      "rsi_value": 83.51,
-      "rsi_bull_ok": true,
-      "rsi_bear_ok": false,
-      "bull_fvg_count": 6,
-      "bear_fvg_count": 0,
-      "bull_ob_count": 3,
-      "bear_ob_count": 0,
-      "trend": 1
-    },
-    "lot_a": {
-      "qty": 86911.9,
-      "status": "closed"
-    },
-    "lot_b": {
-      "qty": 86911.9,
-      "status": "open"
-    },
-    "realized_pnl": 3370.8536101333716
-  },
   "SEIIRT__smc": {
     "direction": "short",
     "entry": 11208.0,
@@ -468,7 +327,7 @@
     "trade_id": 5038,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796130973749,
+    "last_checked_ms": 1796131887743,
     "raw_direction": "long",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -517,7 +376,7 @@
     "trade_id": 5039,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796130992858,
+    "last_checked_ms": 1796131911186,
     "raw_direction": "long",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -566,7 +425,7 @@
     "trade_id": 5041,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796130982591,
+    "last_checked_ms": 1796131897553,
     "raw_direction": "long",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -605,7 +464,7 @@
   "NOTIRT__smc": {
     "direction": "short",
     "entry": 87.0,
-    "sl": 87.65184253694484,
+    "sl": 87.0,
     "sl_initial": 87.65184253694484,
     "tp1": 86.02223619458275,
     "tp2": 85.04447238916548,
@@ -615,7 +474,7 @@
     "trade_id": 5046,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796130968649,
+    "last_checked_ms": 1796131879543,
     "raw_direction": "long",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -644,60 +503,12 @@
     },
     "lot_a": {
       "qty": 1149.4,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 1149.4,
       "status": "open"
-    }
-  },
-  "HBARIRT__smc": {
-    "direction": "long",
-    "entry": 15572.0,
-    "sl": 15459.397724269274,
-    "sl_initial": 15459.397724269274,
-    "tp1": 15740.903413596086,
-    "tp2": 15909.806827192178,
-    "source_label": "ICT/SMC Scalp Pro",
-    "opened_at": "2026-12-01 13:00:00",
-    "margin_symbol": "HBAR_IRT",
-    "trade_id": 5049,
-    "margin_irt": 200000.0,
-    "notional_irt": 200000.0,
-    "last_checked_ms": 1796130963517,
-    "raw_direction": "short",
-    "leverage": 1.0,
-    "timeframe": "15m",
-    "candle_time": "2026-12-01 13:00:00",
-    "session": "لندن",
-    "adx_value": null,
-    "signal_score": 5,
-    "market_snapshot": {
-      "recent_bull_sweep": true,
-      "recent_bear_sweep": true,
-      "vol_spike": true,
-      "strong_bull_rej": false,
-      "strong_bear_rej": true,
-      "htf_bullish": true,
-      "htf_bearish": false,
-      "discount_zone": true,
-      "premium_zone": false,
-      "rsi_value": 44.89,
-      "rsi_bull_ok": false,
-      "rsi_bear_ok": true,
-      "bull_fvg_count": 5,
-      "bear_fvg_count": 4,
-      "bull_ob_count": 2,
-      "bear_ob_count": 0,
-      "trend": -1
     },
-    "lot_a": {
-      "qty": 6.4217,
-      "status": "open"
-    },
-    "lot_b": {
-      "qty": 6.4218,
-      "status": "open"
-    }
+    "realized_pnl": 1123.841717946592
   }
 }
