@@ -1,6 +1,6 @@
 {
   "_trade_counter": 5119,
-  "_paper_balance_irt": 3253788.304984331,
+  "_paper_balance_irt": 3266751.3618958076,
   "ADAIRT__smc__last_candle": "2026-12-02 15:00:00",
   "SEIIRT__smc__last_candle": "2026-12-02 21:30:00",
   "SHIBIRT__smc__last_candle": "2026-12-02 21:30:00",
@@ -58,7 +58,7 @@
     "trade_id": 4813,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796255147667,
+    "last_checked_ms": 1796256066930,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -98,7 +98,7 @@
     "trade_id": 4934,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796255166091,
+    "last_checked_ms": 1796256088417,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -139,7 +139,7 @@
     "trade_id": 4935,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796255194168,
+    "last_checked_ms": 1796256119143,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -166,60 +166,10 @@
       "status": "open"
     }
   },
-  "XRPIRT__smc": {
-    "direction": "long",
-    "entry": 281130.5,
-    "sl": 281130.5,
-    "sl_initial": 279061.20384538476,
-    "tp1": 284234.44423192285,
-    "tp2": 287338.3884638457,
-    "source_label": "ICT/SMC Scalp Pro",
-    "opened_at": "2026-12-01 22:30:00",
-    "margin_symbol": "XRP_IRT",
-    "trade_id": 5075,
-    "margin_irt": 200000.0,
-    "notional_irt": 200000.0,
-    "last_checked_ms": 1796255194964,
-    "raw_direction": "short",
-    "leverage": 1.0,
-    "timeframe": "15m",
-    "candle_time": "2026-12-01 22:30:00",
-    "session": "نیویورک",
-    "adx_value": null,
-    "signal_score": 5,
-    "market_snapshot": {
-      "recent_bull_sweep": false,
-      "recent_bear_sweep": true,
-      "vol_spike": true,
-      "strong_bull_rej": false,
-      "strong_bear_rej": true,
-      "htf_bullish": true,
-      "htf_bearish": false,
-      "discount_zone": true,
-      "premium_zone": false,
-      "rsi_value": 31.24,
-      "rsi_bull_ok": false,
-      "rsi_bear_ok": true,
-      "bull_fvg_count": 3,
-      "bear_fvg_count": 3,
-      "bull_ob_count": 2,
-      "bear_ob_count": 0,
-      "trend": -1
-    },
-    "lot_a": {
-      "qty": 0.3,
-      "status": "closed"
-    },
-    "lot_b": {
-      "qty": 0.3,
-      "status": "open"
-    },
-    "realized_pnl": 931.1832695768563
-  },
   "ADAIRT__st": {
     "direction": "short",
     "entry": 44768.5,
-    "sl": 45532.04499937945,
+    "sl": 44768.5,
     "sl_initial": 45532.04499937945,
     "tp1": 43623.18250093083,
     "tp2": 42477.86500186165,
@@ -229,7 +179,7 @@
     "trade_id": 5091,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796255142702,
+    "last_checked_ms": 1796256060978,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -249,12 +199,13 @@
     },
     "lot_a": {
       "qty": 6.70114,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 6.70114,
       "status": "open"
-    }
+    },
+    "realized_pnl": 7674.932905712375
   },
   "ETHIRT__st": {
     "direction": "short",
@@ -269,7 +220,7 @@
     "trade_id": 5092,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796255154602,
+    "last_checked_ms": 1796256074725,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -299,7 +250,7 @@
   "SOLIRT__st": {
     "direction": "short",
     "entry": 21903414.0,
-    "sl": 22251299.961338993,
+    "sl": 21903414.0,
     "sl_initial": 22251299.961338993,
     "tp1": 21381585.05799151,
     "tp2": 20859756.11598302,
@@ -309,7 +260,7 @@
     "trade_id": 5094,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796255176598,
+    "last_checked_ms": 1796256099773,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -329,12 +280,13 @@
     },
     "lot_a": {
       "qty": 0.013,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 0.014,
       "status": "open"
-    }
+    },
+    "realized_pnl": 6783.77624611039
   },
   "TRBIRT__smc": {
     "direction": "short",
@@ -349,7 +301,7 @@
     "trade_id": 5099,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796255185245,
+    "last_checked_ms": 1796256111597,
     "raw_direction": "long",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -399,7 +351,7 @@
     "trade_id": 5102,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796255168960,
+    "last_checked_ms": 1796256091160,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -439,7 +391,7 @@
     "trade_id": 5103,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796255157825,
+    "last_checked_ms": 1796256078165,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -480,7 +432,7 @@
     "trade_id": 5112,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796255152369,
+    "last_checked_ms": 1796256072321,
     "raw_direction": "long",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -529,7 +481,7 @@
     "trade_id": 5113,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796255162158,
+    "last_checked_ms": 1796256084038,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -578,7 +530,7 @@
     "trade_id": 5118,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796255158595,
+    "last_checked_ms": 1796256079785,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -611,55 +563,6 @@
     },
     "lot_b": {
       "qty": 20557.6,
-      "status": "open"
-    }
-  },
-  "SOLIRT__smc": {
-    "direction": "long",
-    "entry": 21474064.0,
-    "sl": 21287107.469956774,
-    "sl_initial": 21287107.469956774,
-    "tp1": 21754498.795064837,
-    "tp2": 22034933.59012968,
-    "source_label": "ICT/SMC Scalp Pro",
-    "opened_at": "2026-12-02 23:15:00",
-    "margin_symbol": "SOL_IRT",
-    "trade_id": 5119,
-    "margin_irt": 200000.0,
-    "notional_irt": 200000.0,
-    "last_checked_ms": 1796255177236,
-    "raw_direction": "short",
-    "leverage": 1.0,
-    "timeframe": "15m",
-    "candle_time": "2026-12-02 23:15:00",
-    "session": "نیویورک",
-    "adx_value": null,
-    "signal_score": 5,
-    "market_snapshot": {
-      "recent_bull_sweep": false,
-      "recent_bear_sweep": false,
-      "vol_spike": true,
-      "strong_bull_rej": false,
-      "strong_bear_rej": true,
-      "htf_bullish": false,
-      "htf_bearish": true,
-      "discount_zone": true,
-      "premium_zone": false,
-      "rsi_value": 23.14,
-      "rsi_bull_ok": false,
-      "rsi_bear_ok": true,
-      "bull_fvg_count": 0,
-      "bear_fvg_count": 6,
-      "bull_ob_count": 0,
-      "bear_ob_count": 3,
-      "trend": -1
-    },
-    "lot_a": {
-      "qty": 0.004,
-      "status": "open"
-    },
-    "lot_b": {
-      "qty": 0.004,
       "status": "open"
     }
   }
