@@ -1,6 +1,6 @@
 {
   "_trade_counter": 3619,
-  "_paper_balance_irt": 4420618.504419195,
+  "_paper_balance_irt": 4458761.218712296,
   "BTCIRT__smc__last_candle": "2026-12-04 20:30:00",
   "SOLIRT__smc__last_candle": "2026-12-04 20:45:00",
   "DOGEIRT__smc__last_candle": "2026-12-04 20:30:00",
@@ -44,46 +44,5 @@
   "XRPIRT__st__last_candle": "2026-11-30 22:00:00",
   "GRAMIRT__st__last_candle": "2026-12-02 12:45:00",
   "DOGSIRT__st__last_candle": "2026-12-03 06:15:00",
-  "SEIIRT__st__last_candle": "2026-11-29 21:15:00",
-  "BTCIRT__st": {
-    "direction": "short",
-    "entry": 15472891710.0,
-    "sl": 15472891710.0,
-    "sl_initial": 16128602803.228508,
-    "tp1": 14489325070.157238,
-    "tp2": 13505758430.314478,
-    "source_label": "Supertrend+ADX",
-    "opened_at": "2026-12-04 07:45:00",
-    "margin_symbol": "BTC_IRT",
-    "trade_id": 3599,
-    "margin_irt": 200000.0,
-    "notional_irt": 600000.0,
-    "last_checked_ms": 1796425413411,
-    "raw_direction": "short",
-    "leverage": 3.0,
-    "timeframe": "15m",
-    "candle_time": "2026-12-04 07:45:00",
-    "session": "آسیا",
-    "adx_value": 20.060961712205707,
-    "signal_score": null,
-    "market_snapshot": {
-      "adx": 20.061,
-      "di_plus": 14.124,
-      "di_minus": 31.35,
-      "ema_trend": 55316.439945,
-      "close_vs_ema": "below",
-      "volume": 3842.1802,
-      "vol_ma": 965.8212,
-      "vol_above_ma": true
-    },
-    "lot_a": {
-      "qty": 1.938e-05,
-      "status": "closed"
-    },
-    "lot_b": {
-      "qty": 1.939e-05,
-      "status": "open"
-    },
-    "realized_pnl": 19061.52148015273
-  }
+  "SEIIRT__st__last_candle": "2026-11-29 21:15:00"
 }
