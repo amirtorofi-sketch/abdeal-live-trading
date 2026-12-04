@@ -1,6 +1,6 @@
 {
   "_trade_counter": 3619,
-  "_paper_balance_irt": 3981902.8407352744,
+  "_paper_balance_irt": 4061748.3169489275,
   "BTCIRT__smc__last_candle": "2026-12-04 20:30:00",
   "SOLIRT__smc__last_candle": "2026-12-04 20:45:00",
   "DOGEIRT__smc__last_candle": "2026-12-04 20:30:00",
@@ -45,47 +45,6 @@
   "GRAMIRT__st__last_candle": "2026-12-02 12:45:00",
   "DOGSIRT__st__last_candle": "2026-12-03 06:15:00",
   "SEIIRT__st__last_candle": "2026-11-29 21:15:00",
-  "SEIIRT__st": {
-    "direction": "short",
-    "entry": 11270.0,
-    "sl": 11270.0,
-    "sl_initial": 11802.780684535663,
-    "tp1": 10470.828973196507,
-    "tp2": 9671.657946393012,
-    "source_label": "Supertrend+ADX",
-    "opened_at": "2026-11-29 21:15:00",
-    "margin_symbol": "SEI_IRT",
-    "trade_id": 3370,
-    "margin_irt": 200000.0,
-    "notional_irt": 600000.0,
-    "last_checked_ms": 1796422764929,
-    "raw_direction": "short",
-    "leverage": 3.0,
-    "timeframe": "15m",
-    "candle_time": "2026-11-29 21:15:00",
-    "session": "نیویورک",
-    "adx_value": 45.0424917592567,
-    "signal_score": null,
-    "market_snapshot": {
-      "adx": 45.042,
-      "di_plus": 20.407,
-      "di_minus": 24.314,
-      "ema_trend": 0.037706,
-      "close_vs_ema": "below",
-      "volume": 6564018.7,
-      "vol_ma": 2373030.19,
-      "vol_above_ma": true
-    },
-    "lot_a": {
-      "qty": 26.6,
-      "status": "closed"
-    },
-    "lot_b": {
-      "qty": 26.6,
-      "status": "open"
-    },
-    "realized_pnl": 21257.949312972916
-  },
   "HBARIRT__st": {
     "direction": "short",
     "entry": 15184.0,
@@ -99,7 +58,7 @@
     "trade_id": 3569,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796422753637,
+    "last_checked_ms": 1796423637308,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -140,7 +99,7 @@
     "trade_id": 3578,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796422787683,
+    "last_checked_ms": 1796423669947,
     "raw_direction": "long",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -180,7 +139,7 @@
     "trade_id": 3587,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796422779069,
+    "last_checked_ms": 1796423660416,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -221,7 +180,7 @@
     "trade_id": 3589,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796422741076,
+    "last_checked_ms": 1796423624041,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -262,7 +221,7 @@
     "trade_id": 3591,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796422744358,
+    "last_checked_ms": 1796423628031,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -303,7 +262,7 @@
     "trade_id": 3599,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796422731037,
+    "last_checked_ms": 1796423615620,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -334,7 +293,7 @@
   "PEPEIRT__st": {
     "direction": "short",
     "entry": 0.9968699999999999,
-    "sl": 1.0448218688355795,
+    "sl": 0.9968699999999999,
     "sl_initial": 1.0448218688355795,
     "tp1": 0.9249421967466305,
     "tp2": 0.8530143934932612,
@@ -344,7 +303,7 @@
     "trade_id": 3600,
     "margin_irt": 200000.0,
     "notional_irt": 600000.0,
-    "last_checked_ms": 1796422761609,
+    "last_checked_ms": 1796423645306,
     "raw_direction": "short",
     "leverage": 3.0,
     "timeframe": "15m",
@@ -364,12 +323,13 @@
     },
     "lot_a": {
       "qty": 300941.9,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 300941.9,
       "status": "open"
-    }
+    },
+    "realized_pnl": 21646.089773895186
   },
   "DOGSIRT__smc": {
     "direction": "short",
@@ -384,7 +344,7 @@
     "trade_id": 3607,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422738130,
+    "last_checked_ms": 1796423621608,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -435,7 +395,7 @@
     "trade_id": 3608,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422746692,
+    "last_checked_ms": 1796423629674,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -476,7 +436,7 @@
   "HBARIRT__smc": {
     "direction": "short",
     "entry": 14251.0,
-    "sl": 14522.42575599836,
+    "sl": 14251.0,
     "sl_initial": 14522.42575599836,
     "tp1": 13843.861366002458,
     "tp2": 13436.722732004917,
@@ -486,7 +446,7 @@
     "trade_id": 3609,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422755923,
+    "last_checked_ms": 1796423638050,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -516,12 +476,13 @@
     },
     "lot_a": {
       "qty": 14.0341,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 14.0341,
       "status": "open"
-    }
+    },
+    "realized_pnl": 5713.824303384898
   },
   "XRPIRT__smc": {
     "direction": "short",
@@ -536,7 +497,7 @@
     "trade_id": 3610,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422792266,
+    "last_checked_ms": 1796423674676,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -586,7 +547,7 @@
     "trade_id": 3611,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422732115,
+    "last_checked_ms": 1796423616489,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -636,7 +597,7 @@
     "trade_id": 3612,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422735120,
+    "last_checked_ms": 1796423618950,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -686,7 +647,7 @@
     "trade_id": 3613,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422750544,
+    "last_checked_ms": 1796423634261,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -736,7 +697,7 @@
     "trade_id": 3614,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422775707,
+    "last_checked_ms": 1796423657851,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -786,7 +747,7 @@
     "trade_id": 3615,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422724247,
+    "last_checked_ms": 1796423608321,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -836,7 +797,7 @@
     "trade_id": 3616,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422772541,
+    "last_checked_ms": 1796423655212,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -886,7 +847,7 @@
     "trade_id": 3617,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422783063,
+    "last_checked_ms": 1796423665553,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -926,7 +887,7 @@
   "ARBIRT__smc": {
     "direction": "short",
     "entry": 36174.5,
-    "sl": 37376.670915456605,
+    "sl": 36174.5,
     "sl_initial": 37376.670915456605,
     "tp1": 34371.24362681509,
     "tp2": 32567.987253630185,
@@ -936,7 +897,7 @@
     "trade_id": 3618,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422728070,
+    "last_checked_ms": 1796423612307,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -966,12 +927,13 @@
     },
     "lot_a": {
       "qty": 5.5287,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 5.5287,
       "status": "open"
-    }
+    },
+    "realized_pnl": 9969.6635104274
   },
   "SEIIRT__smc": {
     "direction": "short",
@@ -986,7 +948,7 @@
     "trade_id": 3619,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796422768236,
+    "last_checked_ms": 1796423651027,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
