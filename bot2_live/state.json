@@ -1,5 +1,5 @@
 {
-  "_trade_counter": 3621,
+  "_trade_counter": 3622,
   "_paper_balance_irt": 4458761.218712296,
   "BTCIRT__smc__last_candle": "2026-12-04 20:30:00",
   "SOLIRT__smc__last_candle": "2026-12-04 20:45:00",
@@ -22,7 +22,7 @@
   "DOGSIRT__smc__last_candle": "2026-12-04 16:15:00",
   "SHIBIRT__smc__last_candle": "2026-12-04 07:00:00",
   "ADAIRT__smc__last_candle": "2026-12-04 20:45:00",
-  "PEPEIRT__smc__last_candle": "2026-12-04 08:30:00",
+  "PEPEIRT__smc__last_candle": "2026-12-05 00:00:00",
   "NOTIRT__smc__last_candle": "2026-12-04 04:30:00",
   "XRPIRT__smc__last_candle": "2026-12-04 23:30:00",
   "FLOKIIRT__st__last_candle": "2026-12-04 05:45:00",
@@ -58,7 +58,7 @@
     "trade_id": 3620,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796429042883,
+    "last_checked_ms": 1796429937586,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -108,7 +108,7 @@
     "trade_id": 3621,
     "margin_irt": 200000.0,
     "notional_irt": 400000.0,
-    "last_checked_ms": 1796429056509,
+    "last_checked_ms": 1796429950569,
     "raw_direction": "short",
     "leverage": 2.0,
     "timeframe": "15m",
@@ -142,6 +142,56 @@
     },
     "lot_b": {
       "qty": 0.8,
+      "status": "open"
+    }
+  },
+  "PEPEIRT__smc": {
+    "direction": "short",
+    "entry": 0.83862,
+    "sl": 0.8928851965278047,
+    "sl_initial": 0.8928851965278047,
+    "tp1": 0.7572222052082929,
+    "tp2": 0.6758244104165858,
+    "source_label": "ICT/SMC v2",
+    "opened_at": "2026-12-05 00:00:00",
+    "margin_symbol": "PEPE_IRT",
+    "trade_id": 3622,
+    "margin_irt": 200000.0,
+    "notional_irt": 400000.0,
+    "last_checked_ms": 1796429929787,
+    "raw_direction": "short",
+    "leverage": 2.0,
+    "timeframe": "15m",
+    "candle_time": "2026-12-05 00:00:00",
+    "session": "آسیا",
+    "adx_value": null,
+    "signal_score": 4,
+    "market_snapshot": {
+      "recent_bull_sweep": false,
+      "recent_bear_sweep": false,
+      "vol_spike": false,
+      "strong_bull_rej": false,
+      "strong_bear_rej": true,
+      "htf_bullish": false,
+      "htf_bearish": true,
+      "discount_zone": true,
+      "premium_zone": false,
+      "rsi_value": 24.05,
+      "rsi_bull_ok": false,
+      "rsi_bear_ok": true,
+      "trend_strong": true,
+      "trend": -1,
+      "bull_fvg_count": 0,
+      "bear_fvg_count": 5,
+      "bull_ob_count": 0,
+      "bear_ob_count": 3
+    },
+    "lot_a": {
+      "qty": 238487.0,
+      "status": "open"
+    },
+    "lot_b": {
+      "qty": 238487.0,
       "status": "open"
     }
   }
