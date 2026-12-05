@@ -1,6 +1,6 @@
 {
   "_trade_counter": 5263,
-  "_paper_balance_irt": 3311591.905962576,
+  "_paper_balance_irt": 3317289.2583620646,
   "ADAIRT__smc__last_candle": "2026-12-04 18:45:00",
   "SEIIRT__smc__last_candle": "2026-12-05 03:30:00",
   "SHIBIRT__smc__last_candle": "2026-12-04 14:30:00",
@@ -58,7 +58,7 @@
     "trade_id": 5257,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796453153284,
+    "last_checked_ms": 1796454071315,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -107,7 +107,7 @@
     "trade_id": 5258,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796453180053,
+    "last_checked_ms": 1796454094093,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -146,7 +146,7 @@
   "XLMIRT__smc": {
     "direction": "long",
     "entry": 30643.9,
-    "sl": 29479.9397974405,
+    "sl": 30643.9,
     "sl_initial": 29479.9397974405,
     "tp1": 32389.840303839253,
     "tp2": 34135.7806076785,
@@ -156,7 +156,7 @@
     "trade_id": 5259,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796453182123,
+    "last_checked_ms": 1796454096957,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -185,12 +185,13 @@
     },
     "lot_a": {
       "qty": 3.2632,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 3.2633,
       "status": "open"
-    }
+    },
+    "realized_pnl": 5697.352399488247
   },
   "DOGSIRT__smc": {
     "direction": "long",
@@ -205,7 +206,7 @@
     "trade_id": 5260,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796453145128,
+    "last_checked_ms": 1796454064687,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
@@ -254,7 +255,7 @@
     "trade_id": 5262,
     "margin_irt": 200000.0,
     "notional_irt": 200000.0,
-    "last_checked_ms": 1796453163844,
+    "last_checked_ms": 1796454080346,
     "raw_direction": "short",
     "leverage": 1.0,
     "timeframe": "15m",
